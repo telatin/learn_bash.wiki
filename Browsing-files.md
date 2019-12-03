@@ -40,3 +40,11 @@ As we noticed, ls can receive more than one file. Usually, though, we don't type
 |[0-9] 	|Range, any single digit 	|`reads_R[1-2].fastq`: reads_R1.fastq and reads_R2.fastq |
 |{a,b} 	|Comma separated list of words 	|`photo_{andrea,john}.jpg`: photo_andrea.jpg and photo_john.jpg |
 
+## Getting toy files
+
+This course comes with a structure of directories and test files. To download it  you will need an Internet connection (in the machine you are logged into, so if you use a cluster you might need to go to a net-enabled node).
+
+```
+cd 
+git clone https://github.com/telatin/learn_bash
+```
