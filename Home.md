@@ -2,7 +2,9 @@ Welcome to the **Learn Bash** wiki! The original documentation was in the Dokuwi
 
 ## How to work with a remote server
 
-This section contains preliminary tutorial that you can skip if you already have access to a local terminal (e.g. if you use a Mac or Linux computer).
+To follow this tutorial you will need a UNIX compatible terminal (and an Internet connection). If you have a Mac you'll be able to use your OS X terminal to do almost every step, and of course if you have a Linux machine you'll be perfectly capable of using the Terminal shipping with your distribution.
+
+If you have Windows, you'll probably want to _remotely connect_ to a Linux server via SSH, so there are some notes to do so:
 
  - [SSH connection to a remote server](Connect-via-SSH)
  - [Using screen](Using-"screen")
