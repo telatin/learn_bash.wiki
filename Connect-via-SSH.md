@@ -4,7 +4,7 @@ A Linux computer (including servers and virtual servers) have a command line int
 
 ## Accessing a remote server (from a terminal)
 
-We can access a remote server only if we have a user account inside that server, and of course we need to know the address of the remote server. For this example let's suppose that our username is _ubuntu _and that the remote server has this address _147.188.173.69_.
+We can access a remote server only if we have a user account inside that server, and of course we need to know the address of the remote server. For this example let's suppose that our username is _ubuntu_ and that the remote server has this address _147.188.173.69_.
 
 If your local computer already has a UNIX terminal (e.g. all Macs and all Linux computers have one), you can use your local terminal to connect to the remote machine.
 
