@@ -42,10 +42,10 @@ ls
 ```
 
 We can also add a first switch to this command: to view more details use the -l (long) switch:
-
+```
 ls -l
-
-The shell prompt
+```
+## The shell prompt
 
 Now that you tried the first commands, let's make a step back. The linux shell has a string to tell you it's ready to receive commands. The string is called shell prompt, and can be very minimal, like a simple $, or a more complex thing. As you can guess, it's something we can customize. Usually has a structure like:
 
@@ -92,21 +92,21 @@ Now we are back to our home directory. So we can create a new sub-directory call
 
 ```
 mkdir course
-
+```
 More details on this, but we'll make more examples on Day2: Introduction to the filesystem
 Using the manual for a command
 
 Bundled with your distribution there is a manual. It's useful to know that is there, but it's even more useful understanding how to use it as we'll see that another very handy shell command has the very same behaviour.
 
 The manual command is man, followed by the command:
-
+```
 man ls
-
+```
 When launching the manual, you'll enter an interactive page. You can:
 
-    Scroll using the arrow keys, or “Page Up” and “Page down”, or the space bar to scroll down one page
-    g will go quickly to the beginning of the document, G to the end
-    / enable a serch inside the document: type “/”, a string and then ENTER
-    After a search n will jump to the next occurrence, N to the previous
-    Finally, q to quit
+* Scroll using the arrow keys, or “Page Up” and “Page down”, or the space bar to scroll down one page
+* `g` will go quickly to the beginning of the document, `G` to the end 
+* `/` enable a serch inside the document: type “/”, a string and then ENTER.
+* After a search `n` will jump to the next occurrence, `N` to the previous.   
+*  Finally, `q` to quit
 
