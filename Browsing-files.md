@@ -81,7 +81,13 @@ cp -v phage/*.f?? copies/
 In this case we use a new switch, `-v` (verbose) that will print all the files copied (useful when we want to see the progress). Using both `*` and `?` wildcards we select all the files having an extension of three chars, the first being “f” (_e.g._ fna, faa).
 
 
+## Comments
 
+In bash if we type text after a `#` it is ignored. I will use this feature to explain some commands like:
+```
+# The following line will list the files in your home
+ls -l ~
+```
 
 
 ## Find
@@ -105,13 +111,13 @@ find ~ -name "*.txt"
 ```
 ## Viewing text files
 
-The simples command is cat (concatenate), that can print the content of one or more files. Example:
+The simplest command is `cat` (concatenate), that can print the content of one or more files. Example:
 ```
 cat ~/learn_bash/files/wine.csv
 ```
-Can you type it using a relative path?
+* Can you type it using a relative path?
 
-When a file is very large, it's very convenient to have a look at a fraction of it. The commands head and tail allows to print only the first (or last) lines of a file. By default 10 lines, but you can change this with -n:
+When a file is very large, it's very convenient to have a look at a fraction of it. The commands `head` and `tail` allows to print only the first (or last) lines of a file. By default 10 lines, but you can change this with `-n`:
 ```
 head ~/learn_bash/files/wine.csv
 head -n 3 ~/learn_bash/files/wine.csv
@@ -138,17 +144,17 @@ wc -l ~/learn_bash/files/introduction.txt
 # Also on multiple files
 wc -l ~/learn_bash/phage/*.*
 ```
-E## xtracting matching lines
+## Extracting matching lines
 
 grep is a powerful command to extract lines containing a pattern. The simples use is “grep wordtosearch file”:
 ```
 grep ">" ~/learn_bash/phage/vir_protein.faa
 ```
-In this case the word we looked for is simply the > character, that is, we extracted all the lines containing it. We are not going to expand this, but you can perform complex searches using a language called regular expressions.
+In this case the word we looked for is simply the `>` character, that is, we extracted all the lines containing it. We are not going to expand this, but you can perform [complex searches](https://www.digitalocean.com/community/tutorials/using-grep-regular-expressions-to-search-for-text-patterns-in-linux) using a language called _regular expressions_.
 
 Some switches: `-c` to count the number of matching lines, `-i` to perform a case insensitive search, `-v` to print the lines not containing the pattern.
 
-    Presentation on regular expressions for grep
+See [Presentation on regular expressions for grep](https://www.slideshare.net/vtriqn/regular-expressions-grep-and-egrep?qid=9ab049ed-2390-4b1b-a1f1-11d1830186ff&v=&b=&from_search=20)
 
 ## Redirecting the output
 
