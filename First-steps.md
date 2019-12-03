@@ -31,11 +31,15 @@ Remember that the output will be the _absolute path_ of your current location.
 
 While it might sound strange to have identity problems at your young age, if you use multiple machines it could be that you have more usernames. So if you are unsure about who you are (i.e. what is your current active username):
 
+```
 whoami
+```
 
 What's in your current directory? Try the ls (list) command to see:
 
+```
 ls
+```
 
 We can also add a first switch to this command: to view more details use the -l (long) switch:
 
@@ -45,45 +49,48 @@ The shell prompt
 
 Now that you tried the first commands, let's make a step back. The linux shell has a string to tell you it's ready to receive commands. The string is called shell prompt, and can be very minimal, like a simple $, or a more complex thing. As you can guess, it's something we can customize. Usually has a structure like:
 
+```
 telatin@gmh:~$
+```
 
-That is: username @ machine name : current directory $
+That is: `username` @ `machine name` : `current directory` $
 
 The last character is conventionally a dollar sign ($) for regular users, and a sharp (#) for super-user (administrators). In Linux there is only one administrator called root, but some users could have the privilege to impersonate root from time to time.
 
 Also note that the tilda (~) is a shortcut for your home directory.
 
 Remember that you have to wait to see the shell prompt before issuing new commands. If you don't see it, maybe the previous command is stuck or simply still working.
-Using a demo "program"
 
-Type the command:
+## Using screen
 
-weather.pl
-
-Many programs will give you a short help message using the switches -h or –help. Try with one of these, then get the weather for Cambridge.
-Using screen
-
-Before moving on with the workshop, we will start using a powerful program for a safer and better work on a remote server: screen.
+Before moving on with the workshop, we will start using a powerful program for a safer and better work on a remote server: [screen](Using-"screen").
 
 Assuming you never used screen on the server, you can create a new session using the command:
 
+```
 screen -S course
+```
 
 More details on this: Using screen tutorial or view a video on this
-Navigating the filesystem
+
+## Navigating the filesystem
 
 Now try changing directory, that means setting a new working directory:
 
+```
 cd /tmp
+```
 
-Did it work? Test with pwd.
+## Did it work? Test with pwd.
 
-To return quickly to the home directory, you can use cd without specifying the destination path:
+To return quickly to the home directory, you can use `cd` without specifying the destination path:
 
+```
 cd
-
+```
 Now we are back to our home directory. So we can create a new sub-directory called course:
 
+```
 mkdir course
 
 More details on this, but we'll make more examples on Day2: Introduction to the filesystem
