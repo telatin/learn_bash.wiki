@@ -8,15 +8,15 @@ find ~ -name "*.fna"
 ```
 How many sequences in those files? Last time we counted them first selecting the lines containing '>':
 ```
-grep  '>' ~/examples/phage/vir_cds_from_genomic.fna
+grep  '>' ~/learn_bash/phage/vir_cds_from_genomic.fna
 ```
 We subsequently pass the output of grep to the wc command, using a pipe. We used this trick mainly to make use of the pipes, but grep has a switch (`-c`, for count) for this task:
 ```
 # Counting sequences in a file:
-grep  '>' ~/examples/phage/vir_cds_from_genomic.fna | wc -l 
+grep  '>' ~/learn_bash/phage/vir_cds_from_genomic.fna | wc -l 
  
 # Counting sequences in multiple files using wildcards:
-grep -c  '>' ~/examples/phage/*.fna
+grep -c  '>' ~/learn_bash/phage/*.fna
 ```
 ## FASTQ Format
 
