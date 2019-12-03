@@ -1,1 +1,1 @@
-·Andrea Telatin, 2017-2020
+· [Learn Bash](https://seq.space/notes/) - Andrea Telatin, 2017-2020 
