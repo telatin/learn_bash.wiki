@@ -13,6 +13,6 @@ If you have Windows, you'll probably want to _remotely connect_ to a Linux serve
  - [First steps](First-steps)
     - [More on the filesystem](Filesystem)
  - [The filesystem and basic Linux commands](Browsing-files)
- - [Inspecting text files](Text-files) (TODO)
- - [First steps in bioinformatics](Bioinformatics) (TODO)
+ - [Inspecting text files](Text-files) 
+ - [First steps in bioinformatics](Bioinformatics)
 
