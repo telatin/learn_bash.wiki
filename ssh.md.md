@@ -23,9 +23,10 @@ Are you sure you want to continue connecting (yes/no)?
 You can safely type yes and then hit Enter.
 
 :warning: You'll be prompted to enter the password. Type it very carefully (as errors could prevent us to go on with the practical) and be aware that :!:you won't see asterisks or dots while you type. Just hit enter at the end.
-Terminal emulator for Windows
 
-There is a free terminal emulator for Windows called Putty, that we can download it and launch to access the remote machine. Once launched we just need to type `username@machine_address` in the appropriate form field and then
+## Terminal emulator for Windows
+
+There is a free terminal emulator for Windows called [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), that we can [download](https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe) and launch to access the remote machine. Once launched we just need to type `username@machine_address` in the appropriate form field and then
 
 If this is the first time you try to access a new server, then you'll get a message like this:
 
