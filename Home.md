@@ -6,3 +6,10 @@ This section contains preliminary tutorial that you can skip if you already have
 
  - [SSH connection to a remote server](Connect-via-SSH)
  - [Using screen](Using-"screen")
+
+## Tutorial
+ - [First steps](First-steps)
+ - [The filesystem and basic Linux commands](Browsing-files)
+ - [Inspecting text files](Text-files)
+ - [First steps in bioinformatics](Bioinformatics)
+
