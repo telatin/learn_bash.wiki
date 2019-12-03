@@ -30,6 +30,8 @@ ls -l ~/.bashrc ~/.screenrc /homes/qib/examples/
 ## Using the "shell expansion": wildcards to select multiple files
 
 As we noticed, ls can receive more than one file. Usually, though, we don't type each single item to be listed, but rather we use wildcards, then the shell will expand our shortcuts into a list of paths. There are wildcards, ranges and lists to be used.
+
+
 | Symbol 	| Meaning 	| Example   |
 |---------------|---------------|-----------|
 |* 	|Any set of characters (any length) 	|`*.fasta`: all files ending with “.fasta” |
@@ -37,3 +39,4 @@ As we noticed, ls can receive more than one file. Usually, though, we don't type
 |[a-z] 	|Range: any single lowercase letters 	|`file1[a-c].txt`: files called file1a, file1b and file1c, ending with “.txt” |
 |[0-9] 	|Range, any single digit 	|`reads_R[1-2].fastq`: reads_R1.fastq and reads_R2.fastq |
 |{a,b} 	|Comma separated list of words 	|`photo_{andrea,john}.jpg`: photo_andrea.jpg and photo_john.jpg |
+
