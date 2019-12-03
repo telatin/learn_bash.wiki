@@ -5,4 +5,4 @@ Welcome to the **Learn Bash** wiki! The original documentation was in the Dokuwi
 This section contains preliminary tutorial that you can skip if you already have access to a local terminal (e.g. if you use a Mac or Linux computer).
 
  - [SSH connection to a remote server](ssh.md)
- - [Using screen](screen.md)
+ - [Using screen](Connect-via-SSH)
