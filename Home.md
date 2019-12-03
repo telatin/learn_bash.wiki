@@ -11,6 +11,6 @@ This section contains preliminary tutorial that you can skip if you already have
  - [First steps](First-steps)
     - [More on the filesystem](Filesystem)
  - [The filesystem and basic Linux commands](Browsing-files)
- - [Inspecting text files](Text-files)
- - [First steps in bioinformatics](Bioinformatics)
+ - [Inspecting text files](Text-files) (TODO)
+ - [First steps in bioinformatics](Bioinformatics) (TODO)
 
