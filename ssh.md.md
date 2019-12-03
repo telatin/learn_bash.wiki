@@ -26,6 +26,8 @@ You can safely type yes and then hit Enter.
 
 ## Terminal emulator for Windows
 
+![PuTTY](putty.png)
+
 There is a free terminal emulator for Windows called [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), that we can [download](https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe) and launch to access the remote machine. Once launched we just need to type `username@machine_address` in the appropriate form field and then
 
 If this is the first time you try to access a new server, then you'll get a message like this:
