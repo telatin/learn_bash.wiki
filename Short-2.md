@@ -80,3 +80,5 @@ If you want to increase the space of tabs:
 ```
 less -S -x 20 ~/learn_bash/phage/vir_genomic.gff 
 ```
+
+* See more: [Inspecting text files](Text-files)
