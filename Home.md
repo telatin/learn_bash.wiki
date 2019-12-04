@@ -7,7 +7,8 @@ To follow this tutorial you will need a UNIX compatible terminal (and an Interne
 If you have Windows, you'll probably want to _remotely connect_ to a Linux server via SSH, so there are some notes to do so:
 
  - [SSH connection to a remote server](Connect-via-SSH)
- - [Using screen](Using-"screen")
+ - [Using screen](Using-"screen") (optional)
+ - 📽 [Slides](https://www.slideshare.net/procionesapiente/first-adventure-within-a-shell-andrea-telatin-at-quadram-institute)
 
 ## One day session
  - [Programme](Short-programme)
