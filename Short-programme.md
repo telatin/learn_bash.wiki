@@ -8,6 +8,7 @@ Example program of one day training. The actual timetable will be adjusted accor
 |               |  • Filesystem and basic commands (`ls`, `pwd`, `cd`...)  |
 |               |  • Directories (`mkdir`, `rmdir`)|
 |               |  • Using `find` to locate files |
+|               |  • Anticipating more commands if time allows |
 |               |  :wrench: _Practical:_ Logging in and looking around |
 | 10.30 - 10.45 | _Short Break_ |
 | 10.45 - 11.30 | **Text files and bioinformatics formats** |
