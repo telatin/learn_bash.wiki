@@ -1,4 +1,4 @@
- - Return to: [Programme](Short-programme)
+ ◀️ [Programme](Short-programme)
 
 ## Program pipes
 
@@ -24,4 +24,5 @@ We can save the output of a program into a text file using the `>` redirection o
 grep '>' ~/learn_bash/phage/vir_protein.faa  > ~/course/vir_headers.txt
 ```
 
-* See more: [Inspecting text files](Text-files)
+* See more: [Inspecting text files](Text-files) (if you didn't before)
+* See more: [Running a bioinformatics program](Bioinformatics)
