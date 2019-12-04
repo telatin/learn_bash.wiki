@@ -19,3 +19,5 @@ If you have Windows, you'll probably want to _remotely connect_ to a Linux serve
  - [Inspecting text files](Text-files) 
  - [First steps in bioinformatics](Bioinformatics)
 
+## Further readings
+ - [UNIX Tutorial (Surrey Uni)](http://www.ee.surrey.ac.uk/Teaching/Unix/unix1.html)
