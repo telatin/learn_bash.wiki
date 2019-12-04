@@ -1,4 +1,6 @@
-## Pipes
+ - Return to: [Programme](Short-programme)
+
+## Program pipes
 
 With _program pipes_ we can make use of the Linux programming philosophy: each program performs a small task and they can be chained using the `|` (pipe) operator. The first program output is used as input for the second program and so and forth.
 
