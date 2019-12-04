@@ -9,9 +9,12 @@ If you have Windows, you'll probably want to _remotely connect_ to a Linux serve
  - [SSH connection to a remote server](Connect-via-SSH)
  - [Using screen](Using-"screen")
 
-## Tutorial
+## Short Tutorial
+ - [Short tutorial](Short-tutorial)
+
+## Full tutorial
  - [First steps](First-steps)
-    - [More on the filesystem](Filesystem)
+ - [More on the filesystem](Filesystem) (optional)
  - [The filesystem and basic Linux commands](Browsing-files)
  - [Inspecting text files](Text-files) 
  - [First steps in bioinformatics](Bioinformatics)
