@@ -9,7 +9,8 @@ If you have Windows, you'll probably want to _remotely connect_ to a Linux serve
  - [SSH connection to a remote server](Connect-via-SSH)
  - [Using screen](Using-"screen")
 
-## Short Tutorial
+## One day session
+ - [Programme](Short-programme)
  - [Short tutorial](Short-tutorial)
 
 ## Full tutorial
