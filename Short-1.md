@@ -41,5 +41,26 @@ Now, we can list the files in the downloaded folder, using a relative path (reme
 ls -l ../learn_bash/
 ```
 
+## Find
+
+A powerful command is **find**, that will scan all files and directories present in a path, recursing within subdirectories.
+
+To print all files present in our home:
+```
+find ~
+```
+
+To print all directories present in our ~/learn_bash directory:
+```
+find ~/learn_bash -type d
+```
+
+To print all files ending by "fna":
+```
+find ~/learn_bash -type f -name "*.fna"
+```
+
+
+
  * See also: [More information on the filesystem](Filesystem)
  * See also: [First steps (extended)](Browsing-files)
