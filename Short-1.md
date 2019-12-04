@@ -13,7 +13,7 @@ Type `ls -l` to list the files present in your current directory. You can specif
 
 ## Retrieve training files
 
-From your home directory, retrieve the files bundled with this training website using the following command:
+From your home directory (⚠️ it's very important that you do this from there), retrieve the files bundled with this training website using the following command:
 
 ```
 git clone https://github.com/telatin/learn_bash
@@ -26,6 +26,20 @@ mkdir course
 ```
 
 You can alternatively use the full path, like `mkdir ~/course` (knowing that ~ is the shortcut for your full path to your home)
+
+## Walk around
+
+First, let's move to the _course_ directory:
+
+```
+cd course
+```
+
+Now, we can list the files in the downloaded folder, using a relative path (remember that "." represents the current directory, while ".." represents the upper level directory):
+
+```
+ls -l ../learn_bash/
+```
 
  * See also: [More information on the filesystem](Filesystem)
  * See also: [First steps (extended)](Browsing-files)
