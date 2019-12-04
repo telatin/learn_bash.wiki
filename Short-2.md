@@ -52,4 +52,16 @@ To only print the number of lines:
 wc -l ~/learn_bash/files/introduction.txt
 ```
 
+## Extract sequence headers
+
+Try this exercise alone:
+1. Locate files in the learn_bash directory, that end with "faa" (stands for FASTA amino acidic)
+1. Use cat to print the content of one of such files
+1. Use wc to detect the number of lines
+
+Finally, to extract just the sequence headers:
+```
+grep '>' ~/learn_bash/phage/vir_cds_from_genomic.fna
+```
+
 * See also: [Working with text files](Text-files)
