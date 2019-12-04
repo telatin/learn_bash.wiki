@@ -1,1 +1,1 @@
-· [Learn Bash](https://seq.space/notes/) - Andrea Telatin, 2017-2020 
+· [Bioinformatics at the Command Line](https://seq.space/notes/) - Andrea Telatin, 2017-2020 
