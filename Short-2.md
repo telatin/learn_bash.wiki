@@ -63,5 +63,20 @@ Finally, to extract just the sequence headers:
 ```
 grep '>' ~/learn_bash/phage/vir_cds_from_genomic.fna
 ```
+## Interactive viewer
 
-* See also: [Working with text files](Text-files)
+The **less** command will display a text file for interactive visualization, and behaves like the _man_ command we used before. Try:
+
+```
+less ~/learn_bash/phage/vir_genomic.gff 
+```
+
+If you want to avoid word-wrap and prefer to keep the lines intact: 
+```
+less -S ~/learn_bash/phage/vir_genomic.gff 
+```
+
+If you want to increase the space of tabs:
+```
+less -S -x 20 ~/learn_bash/phage/vir_genomic.gff 
+```
