@@ -60,7 +60,32 @@ To print all files ending by "fna":
 find ~/learn_bash -type f -name "*.fna"
 ```
 
+## Copy 
 
+To copy one or more files we have the **cp** command. A simple test can be (can you rewrite it using relative paths?):
+```
+cp ~/learn_bash/phage/vir_genomic.fna ~/course
+```
+Again, we can use wild cards. Adding the `-v` switch will give us live feedback of the process:
+```
+cp -v ~/learn_bash/misc/test/*.csv ~/course/
+```
+
+## Manual
+
+The detailed explanation of the use of every command is given by **man** (manual). It is an interactive program that allows to scroll and search in the text. Its use is the same for the _less_ command we'll use later.
+
+```
+man cp
+```
+
+ When launching the manual, you'll enter an interactive page. You can:
+
+*    Scroll using the arrow keys, or “`Page Up`” and “`Page down`”, or the `space bar` to scroll down one page
+*    `g` will go quickly to the beginning of the document, `G` to the end
+*    `/` enable a serch inside the document: type “/”, a string and then ENTER
+*    After a search `n` will jump to the next occurrence, `N` to the previous
+*    Finally, `q` to quit
 
  * See also: [More information on the filesystem](Filesystem)
  * See also: [First steps (extended)](Browsing-files)
