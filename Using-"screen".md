@@ -32,10 +32,10 @@ In this section we'll see how to (1) create a new working session, (2) how to co
 
 Since the screen program shows us a Linux terminal, when we type we are talking to the terminal itself. So to interact with screen we need a special shortcut: `Ctrl + A`. This triggers screen to listen to us. Then we can type a second key to specify what we needed:
 
-    `Ctrl + A`, `C` to create a new terminal inside our session
-    `Ctrl + A`, `P` to navigate to the P revious terminal
-    `Ctrl + A`, `N` to navigate to the Next terminal
-    `Ctrl + A`, `D` to Detach from the session: we'll return back to the “parent” terminal where we can reattach to the screen session with screen -r course.
+ * `Ctrl + A`, `C` to create a new terminal inside our session
+ * `Ctrl + A`, `P` to navigate to the P revious terminal
+ * `Ctrl + A`, `N` to navigate to the Next terminal
+ * `Ctrl + A`, `D` to Detach from the session: we'll return back to the “parent” terminal where we can reattach to the screen session with screen -r course.
 
 ## Further reading
 
