@@ -1,4 +1,5 @@
-- [Welcome to the course video](https://vimeo.com/257159096)
+- 📽 [Welcome to the course video](https://vimeo.com/257159096)
+- :arrow_forward: [First slides](https://www.slideshare.net/procionesapiente/first-adventure-within-a-shell-andrea-telatin-at-quadram-institute)
 
 ## Day1: The first tour
 
