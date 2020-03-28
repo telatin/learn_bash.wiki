@@ -10,16 +10,18 @@ If you have Windows, you'll probably want to _remotely connect_ to a Linux serve
  - [Using screen](Using-"screen") (optional)
  - 📽 [Slides](https://www.slideshare.net/procionesapiente/first-adventure-within-a-shell-andrea-telatin-at-quadram-institute)
 
-## One day session
- - [Programme](Short-programme)
- - [Short tutorial](Short-tutorial)
 
 ## Full tutorial
+ - [Programme](Full-programme)
  - [First steps](First-steps)
  - [More on the filesystem](Filesystem) (optional)
  - [The filesystem and basic Linux commands](Browsing-files)
  - [Inspecting text files](Text-files) 
  - [First steps in bioinformatics](Bioinformatics)
+
+## One day session
+ - [Programme](Short-programme)
+ - [Short tutorial](Short-tutorial)
 
 ## Further readings
  - [UNIX Tutorial (Surrey Uni)](http://www.ee.surrey.ac.uk/Teaching/Unix/unix1.html)
