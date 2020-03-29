@@ -22,7 +22,8 @@ Are you sure you want to continue connecting (yes/no)?
 
 You can safely type yes and then hit Enter.
 
-:warning: You'll be prompted to enter the password. Type it very carefully (as errors could prevent us to go on with the practical) and be aware that :!:you won't see asterisks or dots while you type. Just hit enter at the end.
+:warning: You'll be prompted to enter the password. 
+Type it **very carefully** (as errors could prevent us to go on with the practical) and be aware that **you won't see asterisks or dots** while you type. Just hit enter at the end.
 
 ## Terminal emulator for Windows
 
