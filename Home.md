@@ -13,10 +13,18 @@ If you have Windows, you'll probably want to _remotely connect_ to a Linux serve
 
 ## Full tutorial
  - [Programme](Full-programme)
+
+Day 1
  - [First steps](First-steps)
  - [More on the filesystem](Filesystem) (optional)
+
+Day 2
  - [The filesystem and basic Linux commands](Browsing-files)
+
+Day 3
  - [Inspecting text files](Text-files) 
+
+Day 4
  - [First steps in bioinformatics](Bioinformatics)
 
 ## One day session
