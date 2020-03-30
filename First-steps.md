@@ -16,11 +16,11 @@ Follow instructors instructions to log in into your machine. Generally speaking 
 *    Your username
 *    Your password
 
-Review the page on [remote access](Connect-via-SSH) for further details.
+Review the page on 🔗 [remote access](Connect-via-SSH) for further details.
 
 ## Where are you?
 
-By default, when you log into a remote machine, you'll find yourself welcomed in your home directory. This is a special location dedicated to you, where you can save some files. On a typical set up its path will be `/home/username/`, but on complex servers with many users this can vary widely. To check your location, use the `pwd `(print working directory) command:
+By default, when you log into a remote machine, you'll find yourself welcomed in your home directory. This is a special location dedicated to you, where you can save some files. On a typical set up its path will be `/home/username/`, but on complex servers, with many users, this can vary widely. To check your location, use the `pwd `(print working directory) command:
 
 
 ```
