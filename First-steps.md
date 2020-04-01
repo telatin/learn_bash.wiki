@@ -35,7 +35,17 @@ While it might sound strange to have identity problems at your young age, if you
 whoami
 ```
 
-What's in your current directory? Try the ls (list) command to see:
+To quickly go (or return) to our home directory, the command is simply:
+```
+cd
+```
+
+After going to our home, let's download the exercise files from the repository with this command:
+```
+git clone https://github.com/telatin/learn_bash.git
+```
+
+Did we download something? Try the ls (list) command to see:
 
 ```
 ls
@@ -45,6 +55,12 @@ We can also add a first switch to this command: to view more details use the -l 
 ```
 ls -l
 ```
+
+What does the learn_bash directory contains?
+```
+ls -l learn_bash
+```
+
 ## The shell prompt
 
 Now that you tried the first commands, let's make a step back. The linux shell has a string to tell you it's ready to receive commands. The string is called shell prompt, and can be very minimal, like a simple $, or a more complex thing. As you can guess, it's something we can customize. Usually has a structure like:
