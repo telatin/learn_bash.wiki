@@ -40,6 +40,8 @@ To quickly go (or return) to our home directory, the command is simply:
 cd
 ```
 
+## Downloading the repository
+
 After going to our home, let's download the exercise files from the repository with this command:
 ```
 git clone https://github.com/telatin/learn_bash.git
