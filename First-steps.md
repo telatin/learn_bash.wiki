@@ -40,6 +40,11 @@ To quickly go (or return) to our home directory, the command is simply:
 cd
 ```
 
+Create an empty file with your name in your home using the _touch_ command:
+```
+touch ~/AndreaTelatin.txt
+```
+
 ## Downloading the repository
 
 After going to our home, let's download the exercise files from the repository with this command:
