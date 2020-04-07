@@ -20,11 +20,11 @@ ls /
 ```
 Here another example:
 ```
-ls /homes/qib/examples/
+ls /homes/qi/tutorial/
 ```
 You can type as many paths (files or directories) as needed in a single ls command:
 ```
-ls -l ~/.bashrc ~/.screenrc /homes/qib/examples/
+ls -l ~/.bashrc ~/.screenrc /homes/qi/tutorial/
 ```
 
 ## Using the "shell expansion": wildcards to select multiple files
@@ -40,9 +40,9 @@ As we noticed, ls can receive more than one file. Usually, though, we don't type
 |[0-9] 	|Range, any single digit 	|`reads_R[1-2].fastq`: reads_R1.fastq and reads_R2.fastq |
 |{a,b} 	|Comma separated list of words 	|`photo_{andrea,john}.jpg`: photo_andrea.jpg and photo_john.jpg |
 
-## Getting toy files
+## Getting toy files (if you didn't download them before)
 
-This course comes with a structure of directories and test files. To download it  you will need an Internet connection (in the machine you are logged into, so if you use a cluster you might need to go to a net-enabled node).
+This course comes with a structure of directories and test files. To download it you will need an Internet connection (in the machine you are logged into, so if you use a cluster you might need to go to a net-enabled node).
 
 ```
 cd 
@@ -69,9 +69,9 @@ Create a directory called copies inside the examples directory. There are many w
 mkdir copies
 ```
 
-Otherwise you have to craft the proper relative or absolute path (e.g. `mkdir ~/learn_bash/copies`).
+Otherwise, you have to craft the proper relative or absolute path (e.g. the absolute path is `mkdir ~/learn_bash/copies`).
 
-Let's try again to copy some files. In particular we want a selection of files inside the phage directory:
+Let's try again to copy some files. In particular, we want a selection of files inside the phage directory:
 ```
 # If we are not inside the examples directory:
 cd ~/examples/
