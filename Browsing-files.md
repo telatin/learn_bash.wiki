@@ -158,15 +158,17 @@ See [Presentation on regular expressions for grep](https://www.slideshare.net/vt
 
 ## Redirecting the output
 
+Create a `~/day2/` directory.
+
 So far, every command we issues gave us some text lines that we inspected, but we never saved them for long term storage. Consider the following command:
 ```
 find ~/learn_bash -type d
 ```
 If we want to save the output in a new file, the shell offers us a redirection symbol:
 ```
-find ~/learn_bash -type d > ~/examples/directories.txt
+find ~/learn_bash -type d > ~/day2/directories.txt
 ```
-With this command, we created a new file called ~/examples/directories.txt, where the output of find was stored. 
+With this command, we created a new file called ~/day2/directories.txt, where the output of find was stored. 
 
 ⚠️ Note that if the file was already present, it would have been overwritten!
 
@@ -192,9 +194,9 @@ Try counting the lines from two files you choose inside your home, plus `/etc/pa
 
 Now count the lines of `/etc/passwd`, but using a relative path!
 
-Go to the `~/learn_bash/scripts/` and try to list the files included in the ~/examples/scripts/files, using the relative path. 
+Go to the `~/learn_bash/scripts/` and try to list the files included in the `~/learn_bash/files`, using the relative path. 
 
-Finally, always from the `~/learn_bash/scripts/` directory. Save into a file called _phage_files_lines.txt_ placed inside your home the number of lines of each file inside the examples/phage directory. Use only relative paths.
+Finally, always from the `~/learn_bash/scripts/` directory. Save into a file called _phage_files_lines.txt_ placed inside your home the number of lines of each file inside the "learn_bash/phage" directory. Use only relative paths.
 
 ### A trick
 In our training server I installed a library that will colorize (in yellow), the STDERR, leaving unchanged the STOUT stream. To enable it:
