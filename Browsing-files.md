@@ -1,13 +1,13 @@
 ## Listing files
 
-The general syntax is: `ls [options] [files]`. Both the options and the files are optional, and files can be files of directories. Now we introduce some of the options:
+The general syntax is: `ls [options] [files]`. Both the options and the files are optional, and files can be files or directories. Now we introduce some of the options:
 Option 	Description
 * `-a` 	Also show hidden files
 * `-l` 	Long format, will show one file per line, with size, owner, date…
-* `-h` 	Used with _-l_, will display file size in human readable format (e.g. 2.3Mb instead of 2298011 )
+* `-h` 	Used with _-l_, will display file size in human-readable format (e.g. 2.3Mb instead of 2298011 )
 * `-d` 	Show directories as files, without listing their content
 
-The options can be combined together, the following two commands are identical:
+The options can be combined together, and the following two commands are identical:
 
 ```
 ls -l -h -a
@@ -29,7 +29,7 @@ ls -l ~/.bashrc ~/.screenrc /homes/qi/tutorial/
 
 ## Using the "shell expansion": wildcards to select multiple files
 
-As we noticed, ls can receive more than one file. Usually, though, we don't type each single item to be listed, but rather we use wildcards, then the shell will expand our shortcuts into a list of paths. There are wildcards, ranges and lists to be used.
+As we noticed, ls can receive more than one file. Usually, though, we don't type every single item to be listed, but instead we use wildcards, then the shell will expand our shortcuts into a list of paths. There are wildcards, ranges and lists to be used.
 
 
 | Symbol 	| Meaning 	| Example   |
@@ -40,7 +40,7 @@ As we noticed, ls can receive more than one file. Usually, though, we don't type
 |[0-9] 	|Range, any single digit 	|`reads_R[1-2].fastq`: reads_R1.fastq and reads_R2.fastq |
 |{a,b} 	|Comma separated list of words 	|`photo_{andrea,john}.jpg`: photo_andrea.jpg and photo_john.jpg |
 
-## Getting toy files (if you didn't download them before)
+## Getting toy files (:bulb: if you didn't download them before)
 
 This course comes with a structure of directories and test files. To download it you will need an Internet connection (in the machine you are logged into, so if you use a cluster you might need to go to a net-enabled node).
 
@@ -74,11 +74,11 @@ Otherwise, you have to craft the proper relative or absolute path (e.g. the abso
 Let's try again to copy some files. In particular, we want a selection of files inside the phage directory:
 ```
 # If we are not inside the examples directory:
-cd ~/examples/
+cd ~/learn_bash/
 # Copy some files
 cp -v phage/*.f?? copies/
 ```
-In this case we use a new switch, `-v` (verbose) that will print all the files copied (useful when we want to see the progress). Using both `*` and `?` wildcards we select all the files having an extension of three chars, the first being “f” (_e.g._ fna, faa).
+In this case, we use a new switch, `-v` (verbose) that will print all the files copied (useful when we want to see the progress). Using both `*` and `?` wildcards we select all the files having an extension of three chars, the first being “f” (_e.g._ fna, faa).
 
 
 ## Comments
@@ -117,13 +117,13 @@ cat ~/learn_bash/files/wine.csv
 ```
 * Can you type it using a relative path?
 
-When a file is very large, it's very convenient to have a look at a fraction of it. The commands `head` and `tail` allows to print only the first (or last) lines of a file. By default 10 lines, but you can change this with `-n`:
+When a file is huge, it's very convenient to have a look at a fraction of it. The commands `head` and `tail` allows printing only the first (or last) lines of a file. By default 10 lines, but you can change this with `-n`:
 ```
 head ~/learn_bash/files/wine.csv
 head -n 3 ~/learn_bash/files/wine.csv
 tail -n 5 ~/learn_bash/files/wine.csv
 ```
-Do you remember man? Good, as we can now use a new command to interactively view text files that will behave as man:
+Do you remember `man`? Good, as we can now use a new command to interactively view text files that will behave as "man":
 ```
 # Run it, then press 'q' to exit:
 less ~/learn_bash/phage/vir_genomic.gff
@@ -133,7 +133,7 @@ less -S ~/learn_bash/phage/vir_genomic.gff
 ```
 ## Counting lines
 
-Counting the number of lines of a file is a common task. The wc (wordcount) command can do this, and something more.
+Counting the number of lines of a file is a common task. The `wc` (wordcount) command can do this, and something more.
 ```
 # Count lines, words, characters of a file:
 wc ~/learn_bash/files/introduction.txt
@@ -146,46 +146,63 @@ wc -l ~/learn_bash/phage/*.*
 ```
 ## Extracting matching lines
 
-grep is a powerful command to extract lines containing a pattern. The simples use is “grep wordtosearch file”:
+grep is a powerful command to extract lines containing a pattern. The simples use is “grep _wordtosearch_ file”:
 ```
 grep ">" ~/learn_bash/phage/vir_protein.faa
 ```
-In this case the word we looked for is simply the `>` character, that is, we extracted all the lines containing it. We are not going to expand this, but you can perform [complex searches](https://www.digitalocean.com/community/tutorials/using-grep-regular-expressions-to-search-for-text-patterns-in-linux) using a language called _regular expressions_.
-
+In this case, the word we looked for is simply the `>` character, that is, we extracted all the lines containing it. 
+We are not going to expand this, but you can perform [complex searches](https://www.digitalocean.com/community/tutorials/using-grep-regular-expressions-to-search-for-text-patterns-in-linux) using a language called _regular expressions_.
 Some switches: `-c` to count the number of matching lines, `-i` to perform a case insensitive search, `-v` to print the lines not containing the pattern.
 
 See [Presentation on regular expressions for grep](https://www.slideshare.net/vtriqn/regular-expressions-grep-and-egrep?qid=9ab049ed-2390-4b1b-a1f1-11d1830186ff&v=&b=&from_search=20)
 
 ## Redirecting the output
 
-So far every command we issues gave us some text lines that we inspected, but we never saved them for long term storage. Consider the following command:
+So far, every command we issues gave us some text lines that we inspected, but we never saved them for long term storage. Consider the following command:
 ```
 find ~/learn_bash -type d
 ```
-If we want to save the output in a new file, the shell offer us a redirection symbol:
+If we want to save the output in a new file, the shell offers us a redirection symbol:
 ```
 find ~/learn_bash -type d > ~/examples/directories.txt
 ```
-With this command we created a new file, called ~/examples/directories.txt, where the output of find was stored. Note that if the file was already present, it would have been overwritten!
-Our commands print two type of text
+With this command, we created a new file called ~/examples/directories.txt, where the output of find was stored. 
 
-We explained the behaviour of most commands as a set of characters printed on our screen. This is a simplification: the characters printed can be either real output or user messages (technically called standard output and standard error). The '>' sign will redirect the standard output (or STDOUT), but sometimes we are interested in the standard error (or STDERR). Try:
+⚠️ Note that if the file was already present, it would have been overwritten!
+
+## Output streams
+Our commands print two types of text.
+
+We explained the behaviour of most commands as a set of characters printed on our screen. This is a simplification: the characters printed can be either "real output" or user "messages" (technically called _standard output_ and _standard error_). The '>' sign will redirect the standard output (or STDOUT), but sometimes we are interested in the standard error (or STDERR). Try:
 ```
-perl ~/learn_bash/scripts/weather.pl > ~/weather.out
+ls -l ~/.bashrc ~/.404
 ```
 What can you note?
 ```
-perl ~/learn_bash/scripts/weather.pl 2> ~/weather.err
+ls -l ~/.bashrc ~/.404 2> ~/ls_demo.err
 ```
-Now you know how to redirect the standard error (i.e. using 2>).
+Now you know how to redirect the standard error (i.e. using `2>`).
 
-Let's make a real world example: when we align short reads against the reference we expect the output to be the alignments (in SAM/BAM format), but the program can be interested in printing some user information (e.g. alignment progress, how many unmapped reads…), so will use the standard error.
-Try the paths
+Let's make a real-world example: when we align short reads against the reference we expect the output to be the alignments (in SAM/BAM format), but the program can be interested in printing some user information (e.g. alignment progress, how many unmapped reads…), so will use the standard error.
 
-Go to your home directory. Try counting the lines from two files you choose inside your home, plus /etc/passwd. 4)
+## Try the paths
 
-Now count the lines of `/etc/passwd`, but using a relative path! 5)
+Go to your home directory. 
+Try counting the lines from two files you choose inside your home, plus `/etc/passwd`.
+
+Now count the lines of `/etc/passwd`, but using a relative path!
 
 Go to the `~/learn_bash/scripts/` and try to list the files included in the ~/examples/scripts/files, using the relative path. 
 
 Finally, always from the `~/learn_bash/scripts/` directory. Save into a file called _phage_files_lines.txt_ placed inside your home the number of lines of each file inside the examples/phage directory. Use only relative paths.
+
+### A trick
+In our training server I installed a library that will colorize (in yellow), the STDERR, leaving unchanged the STOUT stream. To enable it:
+```
+source /homes/lib/load_stderred
+```
+Try now:
+```
+ls -l ~/.bashrc ~/.404
+```
+
