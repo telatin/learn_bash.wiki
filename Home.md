@@ -20,6 +20,7 @@ Day 1
 
 Day 2
  - [The filesystem and basic Linux commands](Browsing-files)
+ - [Install miniconda](Install-conda)
 
 Day 3
  - [Inspecting text files](Text-files) 
