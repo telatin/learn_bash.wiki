@@ -208,3 +208,6 @@ Try now:
 ls -l ~/.bashrc ~/.404
 ```
 
+## See also
+* [Install miniconda](Install-conda)
+* [How to use nano](https://linuxize.com/post/how-to-use-nano-text-editor/)
