@@ -23,3 +23,14 @@ After installing, we need to activate it:
 eval "$(~/miniconda/bin/conda shell.bash hook)"
 conda init
 ```
+
+## Let's try it
+
+Search for the `n50` package in the _bioconda_ channel, if found install it.
+
+```bash
+conda search -c bioconda n50
+
+conda install -c bioconda n50
+```
+
