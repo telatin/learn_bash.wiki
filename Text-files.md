@@ -1,4 +1,10 @@
-## Preamble
+## Commands review
+* cat, head, tail, wc
+* grep
+* cut, sort, uniq
+* advanced: sed, awk
+
+## Using nano
 Using nano create a text file called `~/myself.tsv` where to put these data separated by a tab:
 * Surname
 * Name
