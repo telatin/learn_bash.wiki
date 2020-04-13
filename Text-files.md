@@ -1,3 +1,10 @@
+## Preamble
+Using nano create a text file called `~/myself.tsv` where to put these data separated by a tab:
+* Surname
+* Name
+* E-mail
+* Research area
+
 ## FASTA Format
 
 There is no single “file extension” for [FASTA](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=BlastHelp) files, but there are many, the most common and generic being “.fasta” or “.fa”. Sometimes more specific versions are “.faa” for protein files (aminoacidic), and “.fna” for nucleic acids.
@@ -35,10 +42,15 @@ How many reads? We can count the lines and then divide by 4!
 ```
 wc -l ~/learn_bash/files/*.fastq
 ```
-Or we can use a specific bioinformatic tool:
+Or we can use a specific bioinformatics tool (that we can install via miniconda):
 ```
+# Install seqkit
+conda install -y -c bioconda seqkit
+
+# Count reads
 seqkit stats ~/learn_bash/files/*.fastq
 ```
+
 ## GFF: Annotation
 
 The [GFF](http://www.ensembl.org/info/website/upload/gff.html) (General Feature Format) is used to store annotations. An alternative format, called GTF, is more focused on genes annotations while GFF is more generic. They are both TSV (tab separated values), that is they are table where the boundaries across cells are marked by a single tabulation.
@@ -47,19 +59,19 @@ The first lines optionally specify some metadata, and they are preceded by a #.
 
 Let's see an example:
 ```
-less -S ~/examples/phage/vir_genomic.gff
+less -S ~/learn_bash/phage/vir_genomic.gff
  
 # If we want to remove the header lines:
-grep -v '^#' ~/examples/phage/vir_genomic.gff | less -S 
+grep -v '^#' ~/learn_bash/phage/vir_genomic.gff | less -S 
  
 # If we want to increase the tabulation:
-grep -v '^#' ~/examples/phage/vir_genomic.gff | less -S -x 15
+grep -v '^#' ~/learn_bash/phage/vir_genomic.gff | less -S -x 15
 ```
 If we want to extract all the lines with CDSs, and then lines containing the word capsid:
 ```
-grep -w CDS ~/examples/phage/vir_genomic.gff
+grep -w CDS ~/learn_bash/phage/vir_genomic.gff
  
-grep -w CDS ~/examples/phage/vir_genomic.gff | grep -i capsid
+grep -w CDS ~/learn_bash/phage/vir_genomic.gff | grep -i capsid
 ```
 A useful command to extract some columns from a text file is cut:
 ```
@@ -78,11 +90,11 @@ sort -k 3 ~/learn_bash/files/wine.tsv
 ```
 Sometimes we need to increase the space used by tabs to have a clearer view:
 ```
-sort -k 3 /homes/qib/shared/enrolled.tsv | less -S -x 20
+sort -k 3 /homes/2020/binf/data/people.tsv | less -S -x 20
 ```
 
 
-## 🥇 Optional
+## Extra topics
 
 Create a text file in your home directory called `~/reads.fasta` where you should put some substring taken from `~/learn_bash/phage/vir_genomic.fna`.
 
