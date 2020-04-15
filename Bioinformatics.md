@@ -8,9 +8,9 @@ bwa index  ~/learn_bash/phage/vir_genomic.fna
 ```
 ### Alignment: first test!
 
-Now we can align sequences. If you created a simple FASTSA file with some fractions of the reference (suppose you called them ~/learn_bash/phage/seq.fa):
+Now we can align sequences. If you created a simple FASTA file with some fractions of the reference (suppose you called them ~/reads.fa):
 ```
-bwa mem ~/learn_bash/phage/vir_genomic.fna ~/learn_bash/phage/seq.fa > ~/first_alignment.sam
+bwa mem ~/learn_bash/phage/vir_genomic.fna ~/reads.fa > ~/first_alignment.sam
 ```
 Time to inspect your first SAM file!
 ### Alignment: a dataset
