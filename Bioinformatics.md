@@ -1,5 +1,10 @@
 ## Short reads mapping with BWA
 
+Today we will need the some packages that we already installed: bwa, samtools, bedtools. For an extra part we will need spades, n50 and covtobed.
+If you didn't install them you can do it now (using Miniconda):
+```
+conda install -y -c bioconda bwa samtools bedtools spades n50 covtobed
+```
 ### The "SAM" format
 Today we introduce the ["SAM" format](https://en.wikipedia.org/wiki/SAM_(file_format)), to store sequence mappings. It's a highly structured TSV file (tab-delimited) with a header section (lines starting with '@').
 
