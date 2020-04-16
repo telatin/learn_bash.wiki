@@ -29,7 +29,6 @@ I used placeholders surrounded by curly brackets. I will specify that the output
  * Check with _ls_ the content of the output folder
  * Count the reads present in the FASTA files in the output folder, saving the result in "~/stats/fasta_count.txt"
 
-### Optional
 If you finished, try invoking the `n50` program without parameters. Follow its instruction to read the manual (it will behave like _man_ so you know how to exit).
 
 Use _n50_ to calculate the [n50](https://en.wikipedia.org/wiki/N50,_L50,_and_related_statistics) statistics of your contigs, saving the output in `~/stats/n50_test.txt`.
