@@ -1,9 +1,35 @@
-## Short reads mapping with BWA
+## Preamble: de novo assembly
 
+Try doing this _de novo_ section in 15 minutes.
+
+First, install the needed tools:
+```
+conda install -y -c bioconda spades n50
+```
+
+To assemble paired ends, the syntax is:
+```
+spades.py -1 {first_pair_fastq} -2 {second_pair_fastq} -o {new_output_directory}
+```
+
+I used placeholders surrounded by curly brackets. I will specify that the output directory must be `~/assembly`.
+
+ * Locate in your ~/learn_bash/ directory a set of paired end reads with ".fq" extension
+ * How many reads are there in those files? Save the answer in "~/stats/reads_count.txt" (you will need to create the "stats" directory first)
+ * Run **spades** with the freshly identified ".fq" files. 
+ * Check with _ls_ the content of the output folder
+ * Count the reads present in the FASTA files in the output folder, saving the result in "~/stats/fasta_count.txt"
+
+### Optional
+If you finished, try invoking the `n50` program without parameters. Follow its instruction to read the manual (it will behave like _man_ so you know how to exit).
+
+Use _n50_ to calculate the [n50](https://en.wikipedia.org/wiki/N50,_L50,_and_related_statistics) statistics of your contigs, saving the output in `~/stats/n50_test.txt`.
+
+## Short reads mapping with BWA
 Today we will need the some packages that we already installed: bwa, samtools, bedtools. For an extra part we will need spades, n50 and covtobed.
 If you didn't install them you can do it now (using Miniconda):
 ```
-conda install -y -c bioconda bwa samtools bedtools spades n50 covtobed
+conda install -y -c bioconda bwa samtools bedtools covtobed
 ```
 ### The "SAM" format
 Today we introduce the ["SAM" format](https://en.wikipedia.org/wiki/SAM_(file_format)), to store sequence mappings. It's a highly structured TSV file (tab-delimited) with a header section (lines starting with '@').
