@@ -43,7 +43,7 @@ conda install -y -c bioconda bwa samtools bedtools covtobed
 Today we introduce the ["SAM" format](https://en.wikipedia.org/wiki/SAM_(file_format)), to store sequence mappings. It's a highly structured TSV file (tab-delimited) with a header section (lines starting with '@').
 
 ### Understanding a program
-When testing a program it's always a very good idea to make a tiny dataset that we fully understand. That's why your homework has been to create a simple FASTA file with pieces of sequences coming from the Lambda genome. If you want you can copy and paste the sequences presented at the bottom of this page, saving them as `~/reads.fa`.
+When testing a program it's always a very good idea to make a tiny dataset that we fully understand. That's why your homework has been to create a simple FASTA file with pieces of sequences coming from the Lambda genome. If you want you can copy and paste the sequences presented at the [bottom](https://github.com/telatin/learn_bash/wiki/Bioinformatics#readsfa) of this page, saving them as `~/reads.fa`.
 
 The program that we will try today is a popular *mapper* called [bwa](https://github.com/lh3/bwa) and developed by [Heng Li](https://en.wikipedia.org/wiki/Heng_Li).
 
