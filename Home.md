@@ -11,7 +11,16 @@ If you have Windows, you'll probably want to _remotely connect_ to a Linux serve
  - 📽 [Slides](https://www.slideshare.net/procionesapiente/first-adventure-within-a-shell-andrea-telatin-at-quadram-institute)
 
 
-## Full tutorial
+## Short sessions
+
+### CLIMB Big Data training (5-6 October 2020)
+ - [CLIMB Webpage](CLIMB)
+
+### NRP DTP Bioinformatics training (January 2020)
+ - [Programme](Short-programme)
+ - [Short tutorial](Short-tutorial)
+
+## Full tutorial (5 sessions)
  - [Programme](Full-programme)
 
 Day 1
@@ -28,9 +37,7 @@ Day 3
 Day 4
  - [First steps in bioinformatics](Bioinformatics)
 
-## One day session
- - [Programme](Short-programme)
- - [Short tutorial](Short-tutorial)
+
 
 ## Further readings
  - [UNIX Tutorial (Surrey Uni)](http://www.ee.surrey.ac.uk/Teaching/Unix/unix1.html)
