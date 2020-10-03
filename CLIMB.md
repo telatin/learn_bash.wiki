@@ -16,8 +16,14 @@ You will have access to the training server until Friday 9th October, so if you 
 _Introduction to the command line, the client-server model and the UNIX filesystem._
 
 Your first task is to connect to the training server via SSH. Our training server is `climb.seq.space`.
-
 * [Connect via SSH to a remote server](Connect-via-SSH)
+
+
+After you successfully logged in, it's time for feeding the first commands to the terminal.
+* [First commands](Short-1)
+
+Bioinformatics requires the ability to store and extract information from simple text files:
+* [Text files and the command line](Short-2)
 
 ## Tuesday
 
