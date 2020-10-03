@@ -15,6 +15,8 @@ You will have access to the training server until Friday 9th October, so if you 
 
 _Introduction to the command line, the client-server model and the UNIX filesystem._
 
+Your first task is to connect to the training server via SSH. Our training server is `climb.seq.space`.
+
 * [Connect via SSH to a remote server](Connect-via-SSH)
 
 ## Tuesday
