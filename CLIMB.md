@@ -29,11 +29,13 @@ Bioinformatics requires the ability to store and extract information from simple
 
 _Using the command line with bioinformatics files_
 
-## Links
+Some more advanced topics on the command line:
+* [Pipes and redirections](Short-3)
 
+A first bioinformatics excercise:
+* [De novo assembly of short reads](Assembly)
 
-
-### Tutors
+## Tutors
 
 * [Andrea Telatin](https://quadram.ac.uk/people/andrea-telatin/), Senior Bioinformatician, Quadram Institute Bioscience
 * [Anna Price](https://www.cardiff.ac.uk/people/view/1002149-price-anna), Research Software Engineer, University of Cardiff
