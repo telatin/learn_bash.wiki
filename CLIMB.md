@@ -4,9 +4,13 @@
 
 ## Monday
 
+_Introduction to the command line, the client-server model and the UNIX filesystem._
 
+* [Connect via SSH to a remote server](Connect-via-SSH)
 
 ## Tuesday
+
+_Using the command line with bioinformatics files_
 
 ## Links
 
