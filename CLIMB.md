@@ -1,6 +1,15 @@
 # CLIMB Big Data Workshop - 5-6 October 2020
 
+Welcome the first **CLIMB Big Data** workshop! Please, bookmark this page to have ready access to it when needed.
+
+We realize that you have a broad range of familiarity levels with the command line, so we tried to add **optional** material for those who might be quicker in following our tutorial. Don't feel the urgency of doing every task yourself, and try avoiding copying and pasting commands if you don't understand them: it's not worth and you will not improve by doing so.
+
+Feel always free to ask for help and explanations, we are here to help you and our goal is that every participant should learn something new and become a bit more independent in using the command line.
+
+You will have access to the training server until Friday 9th October, so if you will want to try the tutorial yourselves, you'll have plenty of time to do so.
+
 * [Programme](CLIMB-Programme)
+
 
 ## Monday
 
