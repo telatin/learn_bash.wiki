@@ -81,4 +81,9 @@ If you want to increase the space of tabs:
 less -S -x 20 ~/learn_bash/phage/vir_genomic.gff 
 ```
 
+### Homeworks
+
+Install, or ask to have installed, the program [Visual Studio Code](https://code.visualstudio.com/).
+
+### Further reading
 * See more: [Inspecting text files](Text-files)
