@@ -18,6 +18,8 @@ For instant messaging, we can use a [Slack room](https://join.slack.com/t/4ngs/s
 
 _Introduction to the command line, the client-server model and the UNIX filesystem._
 
+Introduction to Linux with Mark Pallen ([slides](https://metarabbit.wordpress.com/2014/10/02/when-will-blast-get-its-nobel-prize/))
+
 Your first task is to connect to the training server via SSH. Our training server is `climb.seq.space`.
 * [Connect via SSH to a remote server](Connect-via-SSH)
 
