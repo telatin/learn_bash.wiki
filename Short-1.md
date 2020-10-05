@@ -1,7 +1,4 @@
- ◀️ [Programme](Short-programme)
-
-
-You connect to a server called `learning.seq.space` using the username and password provided.
+You connect to the training server using the username and password provided.
 
  * See: [Connecting via SSH (how to)](Connect-via-SSH)
 ⚠️ Remember that you will not see the password as you type. If you fail logging in **as for help and do not try again**.
