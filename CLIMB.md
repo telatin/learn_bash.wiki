@@ -30,14 +30,15 @@ After you successfully logged in, it's time for feeding the first commands to th
 Bioinformatics requires the ability to store and extract information from simple text files:
 * [Text files and the command line](Short-2)
 
+Some more advanced topics on the command line:
+* [Pipes and redirections](Short-3)
+
 ## Tuesday
 
 _Using the command line with bioinformatics files_
 
-Some more advanced topics on the command line:
-* [Pipes and redirections](Short-3)
 
-A first bioinformatics excercise:
+A first bioinformatics exercise:
 * [De novo assembly of short reads](Assembly)
 
 ## Tutors
