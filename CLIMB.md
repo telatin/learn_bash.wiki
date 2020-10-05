@@ -8,7 +8,10 @@ Feel always free to ask for help and explanations, we are here to help you and o
 
 You will have access to the training server until Friday 9th October, so if you will want to try the tutorial yourselves, you'll have plenty of time to do so.
 
-* [Programme](CLIMB-Programme)
+### 💬  Slack channel
+
+For instant messaging, we can use a [Slack room](https://join.slack.com/t/4ngs/shared_invite/zt-6omyb2es-HugyNSUzSElW6ZP0C78HXA). Unlike the zoom chat, this has nicer text formatting features and won't disappear after our sessions.
+
 
 
 ## Monday
