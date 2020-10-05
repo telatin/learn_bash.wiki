@@ -48,11 +48,14 @@ How many reads? We can count the lines and then divide by 4!
 ```
 wc -l ~/learn_bash/files/*.fastq
 ```
-Or we can use a specific bioinformatics tool (that we can install via miniconda):
+Or we can use a specific bioinformatics tool: `seqkit`. If we don't have it installed we can use Miniconda:
 ```
-# Install seqkit
+# Install seqkit, if it's not installed
 conda install -y -c bioconda seqkit
+```
 
+Using the subcommand stats to count reads (and have more details on their lengths):
+```
 # Count reads
 seqkit stats ~/learn_bash/files/*.fastq
 ```
