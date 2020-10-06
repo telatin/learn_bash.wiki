@@ -37,6 +37,8 @@ Some more advanced topics on the command line:
 
 _Using the command line with bioinformatics files_
 
+* We will start learning [Some new commands](CLIMB-2)
+* Followed by a [quick DIY track](CLIMB-DIY)
 
 A first bioinformatics exercise:
 * [De novo assembly of short reads](Assembly)
