@@ -102,7 +102,7 @@ sort -k 3 /homes/2020/binf/data/people.tsv | less -S -x 20
 Sometimes with tabular data we want to extract a set of columns. The command **cut** is there for us:
 * `-f` to specify the columns (fields), supports lists (`-f 1,4,6`) and ranges (`-f 1-8`)
 * `-d` the character delimiting the columns. By default is _tab_, but can be `-d ","`.
-
+* `-t` as delimiter. By default _white spaces_. type `-t$'\t'` for tab delimited, or `-t ','` for comma separated
 ```
 # Get Country and Alcohol content:
 cut -f 2,3 ~/learn_bash/files/wine.tsv
