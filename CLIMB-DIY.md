@@ -16,5 +16,5 @@ Copy it in the `course` directory calling it `cds.fa`.
 ✅ Calculate how many sequences are contained in the `cds.fa` file you just copied, 
 and store (redirect) them in a file called `cds_counts.txt` (always in the `course` directory).
 
-✅ Try calculating the number of nucleotides contained in the file `cds.fa`, storing (redirecting) the output in a file called `cds_total.txt` (always in the `course` directory).
+_(optional)_ Try calculating the number of nucleotides contained in the file `cds.fa`, storing (redirecting) the output in a file called `cds_total.txt` (always in the `course` directory).
 
