@@ -110,3 +110,8 @@ cut -f 2,3 ~/learn_bash/files/wine.tsv
 # and sort by alchool:
 cut -f 2-3 ~/learn_bash/files/wine.tsv  | sort -n -k 2
 ```
+
+
+## Try it yourself
+
+➡️ [A 15 minutes test](CLIMB-DIY)
