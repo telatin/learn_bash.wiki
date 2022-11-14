@@ -2,8 +2,8 @@ Welcome to the **Learn Bash** wiki! The original documentation was in the Dokuwi
 
 ## Resources using this repository
 
-:book: [Bash for bioinformatics course](https://telatin.github.io/microbiome-bioinformatics/Bash-course/)
-:star: [Intro to Bash scripting](https://telatin.github.io/microbiome-bioinformatics/Bash-tutorial-1/)
+- **:book: [Bash for bioinformatics course](https://telatin.github.io/microbiome-bioinformatics/Bash-course/)**
+- **:star: [Intro to Bash scripting](https://telatin.github.io/microbiome-bioinformatics/Bash-tutorial-1/)**
 
 ## How to work with a remote server
 
