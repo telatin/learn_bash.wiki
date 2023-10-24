@@ -49,4 +49,3 @@ Since the screen program shows us a Linux terminal, when we type we are talking 
 ## Further reading
 
 For a more information you can read [this article](https://www.linux.com/tutorials/taking-command-terminal-gnu-screen/) about screen.
-[link to new page](does-not-exist.md)
