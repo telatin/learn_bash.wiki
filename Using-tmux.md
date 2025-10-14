@@ -49,5 +49,5 @@ Since tmux shows us a Linux terminal, when we type we are talking to the termina
 ## Further reading
 
 For more information you can read
-[this guide](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) or
+[this guide](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) or
 [this introduction to tmux](https://www.redhat.com/en/blog/introduction-tmux-linux).
