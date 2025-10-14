@@ -15,7 +15,7 @@ and that will wait for us to come back when reconnecting to the server.
 
 ## How?
 
-In this section we'll see how to 
+In this section, we'll see how to 
 
 1. create a new working session,
 2. how to connect to an existing session and
@@ -24,12 +24,18 @@ In this section we'll see how to
 ### To create a tmux session
 
 * Log in to the remote machine.
-* :warning: First of all, we have to check no other tmux session is active:
+* :warning: First of all, we have to check that no other tmux session is active:
      `tmux ls`
 
-* If the previous command gives no output (or a message like "no server running"), then we can create a new session, otherwise we need to attach to the previous session:
-  *  To create a new tmux session, type this command:
-    `tmux new -s course`. With the `-s` switch we gave our session a handy nickname ("course"), but it's not mandatory to do so, but can be very helpful.
+* If the previous command gives no output (or a message like "no server running"), then we can create a new session, otherwise we need to attach to the previous session.
+To create a new tmux session, type this command:
+
+```bash
+tmux new -s course
+``` 
+
+With the `-s` switch we gave our session a handy nickname ("course"), but it's not mandatory to do so, but can be very helpful.
+
 * Now we are inside our tmux session and ready to work. If we close the terminal window, we don't lose what we were doing.
 
 ### To reconnect to an existing tmux session
